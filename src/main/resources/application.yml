@@ -1,0 +1,29 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5050/finalapp
+    username: your_user
+    password: Madagaskar30!
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: iulia.chkhutiashvili@gmail.com
+    password: Madagaskar26!
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+jwt:
+  secret: Madagaskar26!
+  expiration: 86400000
+server:
+  port: 8081
